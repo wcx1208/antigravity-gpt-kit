@@ -1,0 +1,83 @@
+# Copy this template to .github/workflows/ci.yml after granting the `workflow`
+# OAuth scope (e.g. `gh auth refresh -h github.com -s workflow`) or adding it
+# through the GitHub Web UI.
+
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  python-and-node:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, ubuntu-latest]
+        python-version: ["3.12", "3.13"]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Set up Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Install Python dependency
+        run: python -m pip install --upgrade pip psutil
+
+      - name: Compile Python sources
+        run: python -B -m py_compile agy-patch.py adapters/__init__.py adapters/renderer_242.py adapters/renderer_243.py tests/test_adapters.py tests/test_patch_cli.py
+
+      - name: Run Python unit tests
+        run: python -B -m unittest discover -s tests -v
+
+      - name: Check Node syntax
+        run: node --check antigravity-gpt.cjs
+
+      - name: Run Node unit tests
+        run: node --test tests/lease.test.cjs
+
+      - name: Smoke test CLI help, version, and adapter registry
+        run: |
+          python -B agy-patch.py --help
+          python -B agy-patch.py --version
+          python -B agy-patch.py --list-adapters --json
+          node antigravity-gpt.cjs --help
+          node antigravity-gpt.cjs --version
+
+  assets-and-adapters:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Validate SVG XML and adapter LF integrity
+        shell: python
+        run: |
+          import pathlib, sys, xml.etree.ElementTree as ET
+          for svg in sorted(pathlib.Path("assets").glob("*.svg")):
+              ET.parse(svg)
+              print(f"OK SVG: {svg}")
+          for adapter in sorted(pathlib.Path("adapters").glob("renderer_*.py")):
+              data = adapter.read_bytes()
+              if b"\r\n" in data:
+                  sys.exit(f"CRLF detected in {adapter}")
+              print(f"OK LF: {adapter} ({len(data)} bytes)")
