@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Node
+node_modules/
+
+# Logs and runtime state
+*.log
+*.tmp
+.helper.lock
+owned.json
+config.json
+active.json
+diagnostics.json
+lease-*.json
+plan-panel.json
+pending-transition.json
+lease-catalog-status.json
+
+# Binaries, archives, and backups (never commit proprietary assets or local snapshots)
+*.asar
+*.zip
+*.exe
+backup-before-install-*/
+*-trial*/
+
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# OS and editor artifacts
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+.idea/

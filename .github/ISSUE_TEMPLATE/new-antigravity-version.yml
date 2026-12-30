@@ -1,0 +1,53 @@
+name: New Antigravity Version Request
+description: Request a verified renderer adapter for a newly released Antigravity Desktop version.
+title: "[Adapter] Antigravity x.y.z"
+labels: ["adapter-request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping keep the adapter registry accurate.
+        **Never paste tokens, session credentials, authorization payloads, `owned.json`, `config.json`, or full personal logs.**
+        Only share public version numbers and redacted error lines.
+
+  - type: input
+    id: host_version
+    attributes:
+      label: New Antigravity Desktop version
+      placeholder: e.g. 2.44.0
+    validations:
+      required: true
+
+  - type: input
+    id: previous_version
+    attributes:
+      label: Previously working version
+      placeholder: e.g. 2.43.1
+    validations:
+      required: false
+
+  - type: input
+    id: main_js_sha256
+    attributes:
+      label: Embedded renderer main.js SHA-256 (optional)
+      description: Output from read-only `.\AntigravityPatch.cmd --fingerprint` (or preview failure).
+      placeholder: 64-character lowercase hex digest
+    validations:
+      required: false
+
+  - type: textarea
+    id: preview_output
+    attributes:
+      label: Redacted --fingerprint / --preview / --doctor output
+      description: Run `.\AntigravityPatch.cmd --fingerprint` (safe read-only) and remove usernames, local paths, and any sensitive values before pasting.
+      render: text
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: privacy_check
+    attributes:
+      label: Safety confirmation
+      options:
+        - label: I removed local paths, usernames, tokens, receipts, and proprietary binaries.
+          required: true

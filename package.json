@@ -1,0 +1,21 @@
+{
+  "name": "antigravity-gpt-kit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sleep-resilient Windows lease keeper (with optional --monitor-only mode) and CLI companion for Antigravity GPT subscriptions.",
+  "license": "MIT",
+  "author": "wcx1208",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/wcx1208/antigravity-gpt-kit.git"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "check": "node --check antigravity-gpt.cjs",
+    "test": "node --test tests/lease.test.cjs",
+    "doctor": "node antigravity-gpt.cjs doctor",
+    "status": "node antigravity-gpt.cjs status"
+  }
+}

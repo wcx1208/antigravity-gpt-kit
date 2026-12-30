@@ -1,0 +1,25 @@
+[project]
+name = "antigravity-gpt-kit"
+version = "1.0.0"
+description = "Transactional upgrade-recovery helper, pluggable renderer adapters, and sleep-resilient lease keeper for Antigravity GPT subscriptions."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.12"
+authors = [{ name = "wcx1208" }]
+dependencies = [
+  "psutil>=5.9",
+]
+keywords = ["antigravity", "windows", "patch", "upgrade-helper", "lease-keeper", "ai-agents"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Environment :: Win32 (MS Windows)",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: Microsoft :: Windows",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+]
+
+[project.urls]
+Homepage = "https://github.com/wcx1208/antigravity-gpt-kit"
+Repository = "https://github.com/wcx1208/antigravity-gpt-kit"
+Issues = "https://github.com/wcx1208/antigravity-gpt-kit/issues"

@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="antigravity-gpt-kit banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="52%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="18%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowIndigo" cx="84%" cy="82%" r="46%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="55%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+    <linearGradient id="shieldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#6366F1"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#94A3B8" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+    <clipPath id="cardClip">
+      <rect x="8" y="8" width="1184" height="304" rx="20"/>
+    </clipPath>
+  </defs>
+
+  <!-- Outer Card -->
+  <g clip-path="url(#cardClip)">
+    <rect x="8" y="8" width="1184" height="304" fill="url(#bgGrad)"/>
+    <rect x="8" y="8" width="1184" height="304" fill="url(#grid)"/>
+    <rect x="8" y="8" width="1184" height="304" fill="url(#glowCyan)"/>
+    <rect x="8" y="8" width="1184" height="304" fill="url(#glowIndigo)"/>
+
+    <!-- Top luminous hairline -->
+    <rect x="8" y="8" width="1184" height="3" fill="url(#accentGrad)" opacity="0.85"/>
+
+    <!-- Decorative orbital arcs -->
+    <circle cx="96" cy="112" r="145" fill="none" stroke="#38BDF8" stroke-opacity="0.08" stroke-width="1.2"/>
+    <circle cx="96" cy="112" r="195" fill="none" stroke="#818CF8" stroke-opacity="0.06" stroke-width="1" stroke-dasharray="6 8"/>
+
+    <!-- Left Emblem -->
+    <g transform="translate(56, 68)">
+      <rect x="0" y="0" width="76" height="76" rx="18" fill="#0F1D33" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1.5"/>
+      <!-- Stylized orbital ring -->
+      <ellipse cx="38" cy="39" rx="24" ry="11" transform="rotate(-24 38 39)" fill="none" stroke="#38BDF8" stroke-width="2" stroke-opacity="0.85"/>
+      <!-- Center delta/shield core -->
+      <path d="M38 17 L54 49 L38 43 L22 49 Z" fill="url(#shieldGrad)"/>
+      <!-- Satellite node -->
+      <circle cx="57" cy="25" r="4" fill="#34D399"/>
+    </g>
+
+    <!-- Eyebrow Pill -->
+    <g transform="translate(152, 68)">
+      <rect x="0" y="0" width="332" height="24" rx="12" fill="#0F253D" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1"/>
+      <circle cx="14" cy="12" r="3.5" fill="#34D399"/>
+      <text x="26" y="16" fill="#7DD3FC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="0.9">WINDOWS x64 · UPDATE RECOVERY &amp; ADAPTER KIT</text>
+    </g>
+
+    <!-- Main Title -->
+    <text x="152" y="135" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Helvetica, Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="-0.8">
+      <tspan fill="#F8FAFC">antigravity-gpt-</tspan><tspan fill="#38BDF8">kit</tspan>
+    </text>
+
+    <!-- Subtitle -->
+    <text x="56" y="182" fill="#CBD5E1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="400">
+      Safe cross-version update helper, pluggable renderer adapters, and AI-agent
+    </text>
+    <text x="56" y="206" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400">
+      maintenance protocol for Antigravity Desktop GPT subscription integrations.
+    </text>
+
+    <!-- Feature Pills -->
+    <g transform="translate(56, 238)" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Helvetica, Arial, sans-serif" font-size="12" font-weight="600">
+      <rect x="0" y="0" width="154" height="30" rx="8" fill="#132238" stroke="#38BDF8" stroke-opacity="0.3" stroke-width="1"/>
+      <text x="77" y="19" text-anchor="middle" fill="#BAE6FD">Sleep-Resilient Lease</text>
+
+      <rect x="166" y="0" width="184" height="30" rx="8" fill="#132238" stroke="#818CF8" stroke-opacity="0.35" stroke-width="1"/>
+      <text x="258" y="19" text-anchor="middle" fill="#C7D2FE">Exact 2.42.0 / 2.43.1</text>
+
+      <rect x="362" y="0" width="166" height="30" rx="8" fill="#0F2922" stroke="#34D399" stroke-opacity="0.35" stroke-width="1"/>
+      <text x="445" y="19" text-anchor="middle" fill="#A7F3D0">JSON + Fingerprint</text>
+
+      <rect x="540" y="0" width="134" height="30" rx="8" fill="#1E293B" stroke="#64748B" stroke-opacity="0.4" stroke-width="1"/>
+      <text x="607" y="19" text-anchor="middle" fill="#E2E8F0">Zero Credentials</text>
+    </g>
+
+    <!-- Right Terminal Card -->
+    <g transform="translate(756, 48)">
+      <rect x="0" y="0" width="396" height="224" rx="14" fill="#070C17" stroke="#334155" stroke-opacity="0.85" stroke-width="1.2"/>
+      <!-- Header bar -->
+      <path d="M 0 14 Q 0 0 14 0 L 382 0 Q 396 0 396 14 L 396 34 L 0 34 Z" fill="#0F172A"/>
+      <line x1="0" y1="34" x2="396" y2="34" stroke="#1E293B" stroke-width="1"/>
+      <circle cx="20" cy="17" r="5" fill="#F87171" opacity="0.85"/>
+      <circle cx="37" cy="17" r="5" fill="#FBBF24" opacity="0.85"/>
+      <circle cx="54" cy="17" r="5" fill="#34D399" opacity="0.85"/>
+      <text x="206" y="21" text-anchor="middle" fill="#64748B" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="11.5">PowerShell 5.1 · v1.0.0</text>
+
+      <!-- Terminal lines -->
+      <g font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="12.2">
+        <text x="18" y="60" fill="#64748B">&gt;</text>
+        <text x="32" y="60" fill="#E2E8F0">.\AntigravityPatch.cmd --doctor</text>
+        <text x="32" y="79" fill="#34D399">OK  deps + baseline ready (exit 0)</text>
+
+        <text x="18" y="106" fill="#64748B">&gt;</text>
+        <text x="32" y="106" fill="#E2E8F0">.\AntigravityPatch.cmd --status</text>
+        <text x="32" y="125" fill="#38BDF8">HOST_CHANGED -&gt; run --preview (exit 5)</text>
+
+        <text x="18" y="152" fill="#64748B">&gt;</text>
+        <text x="32" y="152" fill="#E2E8F0">.\AntigravityPatch.cmd --preview</text>
+        <text x="32" y="171" fill="#A78BFA">PREVIEW_ONLY · node --check pass (0)</text>
+
+        <text x="18" y="198" fill="#64748B">&gt;</text>
+        <text x="32" y="198" fill="#E2E8F0">.\AntigravityPatch.cmd --install</text>
+        <rect x="282" y="185" width="96" height="20" rx="5" fill="#064E3B" stroke="#10B981" stroke-width="0.8"/>
+        <text x="330" y="199" text-anchor="middle" fill="#6EE7B7" font-size="11" font-weight="700">ready=True</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="8" y="8" width="1184" height="304" rx="20" fill="none" stroke="#334155" stroke-opacity="0.7" stroke-width="1.5"/>
+</svg>

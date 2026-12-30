@@ -1,0 +1,66 @@
+name: Bug Report
+description: Report a bug in agy-patch.py, AntigravityPatch.cmd, or antigravity-gpt.cjs.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Privacy reminder:** Remove local usernames, machine paths, tokens, session credentials, `owned.json`, `config.json`, and raw logs before submitting.
+
+  - type: input
+    id: kit_version
+    attributes:
+      label: antigravity-gpt-kit version
+      placeholder: e.g. 1.0.0
+    validations:
+      required: true
+
+  - type: input
+    id: env
+    attributes:
+      label: Environment (Windows, Python, Node, Antigravity versions)
+      placeholder: Windows 11 x64 / Python 3.13 / Node 22 / Antigravity 2.43.1
+    validations:
+      required: true
+
+  - type: dropdown
+    id: exit_code
+    attributes:
+      label: Observed exit code
+      options:
+        - "0"
+        - "1"
+        - "2"
+        - "3"
+        - "4"
+        - "5"
+        - "Other / unknown"
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Run .\AntigravityPatch.cmd --doctor
+        2. Run .\AntigravityPatch.cmd --status
+    validations:
+      required: true
+
+  - type: textarea
+    id: output
+    attributes:
+      label: Redacted command output
+      render: text
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: privacy_check
+    attributes:
+      label: Safety confirmation
+      options:
+        - label: I removed personal paths, hostnames, tokens, receipts, and proprietary binaries.
+          required: true
