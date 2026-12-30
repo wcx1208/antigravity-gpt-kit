@@ -11,7 +11,7 @@
 [![Python](https://img.shields.io/badge/Python-3.12%20%7C%203.13-3776AB.svg)](#prerequisites)
 [![Node.js](https://img.shields.io/badge/Node.js-22%2B-339933.svg)](#prerequisites)
 [![Adapters](https://img.shields.io/badge/Adapters-2.42.0%20%7C%202.43.1-10B981.svg)](#version-compatibility-matrix)
-[![CI Template](https://img.shields.io/badge/CI-Template%20Included-64748B.svg)](docs/ci.yml.example)
+[![CI](https://github.com/wcx1208/antigravity-gpt-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/wcx1208/antigravity-gpt-kit/actions/workflows/ci.yml)
 
 **English** · [简体中文](README.zh-CN.md)
 
